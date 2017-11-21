@@ -12,4 +12,11 @@ One of the most powerful tools in TDM is building XML Dictionary eXchange Format
 # - VIDEO DEMO
 [https://www.youtube.com/watch?v=nWw2CGA3hcg](https://www.youtube.com/watch?v=nWw2CGA3hcg)
 
+# - SCREEN SHOT
 ![](https://preview.ibb.co/dNtdk6/hinh1.png)
+
+![](https://preview.ibb.co/m5K9Q6/hinh2.png)
+
+![](https://preview.ibb.co/faysdR/hinh3.png)
+
+![](https://preview.ibb.co/empnCm/hinh4.png)
