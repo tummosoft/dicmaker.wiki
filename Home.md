@@ -10,6 +10,6 @@ TDM support Multi-Dictionary Formatter (MDF). Help to easy make formatting and p
 One of the most powerful tools in TDM is building XML Dictionary eXchange Format. With universal XML-based format, convertible from and to other popular formats like Mova, PtkDic, StarDict.
 
 # - VIDEO DEMO
-https://www.youtube.com/watch?v=nWw2CGA3hcg
+[https://www.youtube.com/watch?v=nWw2CGA3hcg](https://www.youtube.com/watch?v=nWw2CGA3hcg)
 
-![]([url=https://preview.ibb.co/dNtdk6/hinh1.png[/url])
+![](https://preview.ibb.co/dNtdk6/hinh1.png)
